@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- For themed icons (Android 13+): the system tints this single colour. The art is drawn on a 512-unit grid (the same as the
+     desktop icon) and scaled into the middle of the 108 dp adaptive-icon
+     canvas, inside the 66 dp circle every launcher mask keeps. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:translateX="18.335" android:translateY="18.125"
+        android:scaleX="0.14" android:scaleY="0.14">
+        <path android:fillColor="#FFFFFFFF" android:pathData="M194.5,100 L240,219 L149,219 Z M194.5,168 L269.7,297 L119.3,297 Z M194.5,241 L302.5,381 L86.5,381 Z M180,380 L210,380 L210,412 L180,412 Z M350,191 L380,273 L320,273 Z M350,238.5 L401.5,333 L298.5,333 Z M350,293 L423,393 L277,393 Z M340,392 L361,392 L361,418 L340,418 Z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M367.5,119.5 a25,25 0 1,0 50,0 a25,25 0 1,0 -50,0 Z" />
+    </group>
+</vector>

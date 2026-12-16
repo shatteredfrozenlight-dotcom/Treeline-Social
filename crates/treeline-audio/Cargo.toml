@@ -1,0 +1,20 @@
+[package]
+name = "treeline-audio"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Microphone, speaker and Opus voice for Treeline: voice notes and live Spaces"
+license-file = "../../LICENSE.md"
+publish = false
+
+[dependencies]
+cpal = { version = "0.18", optional = true }
+opus = "0.4"
+thiserror = "1"
+treeline-shield = { path = "../treeline-shield" }
+treeline-spaces = { path = "../treeline-spaces" }
+
+[features]
+default = ["devices"]
+# The microphone and speaker through cpal (desktop). Phones pass PCM in and out themselves.
+devices = ["dep:cpal"]

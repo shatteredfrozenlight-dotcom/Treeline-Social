@@ -1,0 +1,21 @@
+[package]
+name = "treeline-chat"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+
+[dependencies]
+chacha20poly1305 = "0.10"
+ed25519-dalek = "2"
+hkdf = "0.12"
+hpke = { version = "0.13", default-features = false, features = ["x25519", "alloc"] }
+postcard = { version = "1", features = ["alloc"] }
+rand = "0.8"
+rand_core09 = { version = "0.9", package = "rand_core", features = ["os_rng"] }
+serde = { version = "1", features = ["derive"] }
+sha2 = "0.10"
+thiserror = "1"
+treeline-core = { version = "0.1.0", path = "../treeline-core" }
+vodozemac = "0.11.2"
+x25519-dalek = { version = "2", features = ["static_secrets"] }
+zeroize = "1"

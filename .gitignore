@@ -1,0 +1,9 @@
+/target/
+node_modules/
+.gradle/
+build/
+local.properties
+*.jks
+*.keystore
+.env
+tools/figures/.out/

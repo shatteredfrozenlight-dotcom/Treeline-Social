@@ -1,0 +1,15 @@
+[package]
+name = "wincheck"
+version = "0.0.0"
+edition = "2024"
+
+[dependencies]
+treeline-net = { path = "tn" }
+rand = { path = "rs" }
+windows = { version = "0.62", features = ["Foundation","Foundation_Collections","Devices_Bluetooth","Devices_Bluetooth_Advertisement","Devices_Bluetooth_GenericAttributeProfile","Devices_Enumeration","Devices_WiFi","Devices_WiFiDirect","Networking","Networking_Connectivity","Security_Credentials","Storage_Streams"] }
+
+[workspace]
+
+[patch.crates-io]
+windows-link = { path = "wl" }
+windows-strings = { path = "wst" }

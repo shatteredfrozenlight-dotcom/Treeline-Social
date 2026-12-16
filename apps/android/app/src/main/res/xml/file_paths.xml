@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only these two cache folders can ever be handed to another app: where
+     the camera writes a new photo or video, and a Shield-checked copy of a
+     PDF or text file you chose to open. -->
+<paths>
+    <cache-path name="camera" path="camera/" />
+    <cache-path name="shared" path="shared/" />
+</paths>

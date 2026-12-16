@@ -1,0 +1,29 @@
+[package]
+name = "treeline-app"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "What every Treeline app shares: saved identity and profile, pairing codes, names"
+license-file = "../../LICENSE.md"
+publish = false
+
+[dependencies]
+treeline-core = { path = "../treeline-core" }
+treeline-chat = { path = "../treeline-chat" }
+treeline-net = { path = "../treeline-net" }
+treeline-spaces = { path = "../treeline-spaces" }
+treeline-audio = { path = "../treeline-audio", default-features = false }
+treeline-video = { path = "../treeline-video" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+postcard = { version = "1", features = ["alloc"] }
+base64 = "0.22"
+hex = "0.4"
+rand = "0.8"
+qrcode = { version = "0.14", default-features = false, features = ["svg"] }
+treeline-shield = { path = "../treeline-shield" }
+argon2 = "0.5"
+chacha20poly1305 = "0.10"
+zeroize = "1"
+
+[dev-dependencies]

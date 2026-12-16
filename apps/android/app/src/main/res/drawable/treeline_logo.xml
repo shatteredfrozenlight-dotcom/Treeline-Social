@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Treeline logo, as on the desktop app: two evergreens and a red sun
+     on a dark rounded square. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="34dp" android:height="34dp"
+    android:viewportWidth="512" android:viewportHeight="512">
+    <path android:fillColor="#0F1311"
+        android:pathData="M92,0 L420,0 A92,92 0 0,1 512,92 L512,420 A92,92 0 0,1 420,512 L92,512 A92,92 0 0,1 0,420 L0,92 A92,92 0 0,1 92,0 Z" />
+    <path android:fillColor="#5BBE86" android:pathData="M194.5,100 L240,219 L149,219 Z M194.5,168 L269.7,297 L119.3,297 Z M194.5,241 L302.5,381 L86.5,381 Z M180,380 L210,380 L210,412 L180,412 Z M350,191 L380,273 L320,273 Z M350,238.5 L401.5,333 L298.5,333 Z M350,293 L423,393 L277,393 Z M340,392 L361,392 L361,418 L340,418 Z" />
+    <path android:fillColor="#C8372D" android:pathData="M367.5,119.5 a25,25 0 1,0 50,0 a25,25 0 1,0 -50,0 Z" />
+</vector>

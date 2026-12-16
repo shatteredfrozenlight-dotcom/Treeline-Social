@@ -1,0 +1,37 @@
+[package]
+name = "treeline-radio"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Bluetooth LE and Wi-Fi Direct for the Treeline desktop app (BlueZ/NetworkManager on Linux, WinRT on Windows)"
+
+[dependencies]
+treeline-net = { path = "../treeline-net" }
+rand = "0.8"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+bluer = { version = "0.17", features = ["bluetoothd"] }
+tokio = { version = "1", features = ["rt", "macros", "time", "sync"] }
+futures = "0.3"
+dbus = "0.9"
+uuid = "1"
+# WinRT bindings. Turned on for Windows builds by the desktop app; turn on
+# `check-windows` to type-check the Windows code from Linux.
+windows = { version = "0.62", optional = true, features = [
+    "Foundation",
+    "Foundation_Collections",
+    "Devices_Bluetooth",
+    "Devices_Bluetooth_Advertisement",
+    "Devices_Bluetooth_GenericAttributeProfile",
+    "Devices_Enumeration",
+    "Devices_WiFi",
+    "Devices_WiFiDirect",
+    "Networking",
+    "Networking_Connectivity",
+    "Security_Credentials",
+    "Storage_Streams",
+] }
+
+[features]
+windows-radio = ["dep:windows"]
+check-windows = ["windows-radio"]

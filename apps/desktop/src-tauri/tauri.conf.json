@@ -1,0 +1,35 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Treeline",
+  "version": "0.27.0",
+  "identifier": "social.treeline.desktop",
+  "build": {
+    "frontendDist": "../ui"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "Treeline",
+        "width": 1280,
+        "height": 860,
+        "minWidth": 900,
+        "minHeight": 640,
+        "backgroundColor": "#0F1311"
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data:; media-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["deb", "appimage", "nsis"],
+    "category": "SocialNetworking",
+    "shortDescription": "Peer-to-peer local social network",
+    "longDescription": "Treeline is a peer-to-peer social network that travels device to device over Wi-Fi, Wi-Fi Direct and Bluetooth. No servers, no accounts, no algorithm.",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
+    "linux": { "deb": { "depends": ["libasound2t64 | libasound2", "libdbus-1-3", "gstreamer1.0-plugins-good", "gstreamer1.0-libav | gstreamer1.0-plugins-bad"] } },
+    "windows": { "nsis": { "installMode": "currentUser" } }
+  }
+}

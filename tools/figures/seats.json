@@ -1,0 +1,63 @@
+{
+ "_": "Where each person meets what they sit on, in drawing units: [x, y, kind]. kind b = sits on a log, the stump or a rock; g = stays on the ground (the wheelchair, which pulls up beside the log). Same point for every drawing with the same pose; read off a grid render.",
+ "p01": [
+  320,
+  1500,
+  "b"
+ ],
+ "p02": [
+  250,
+  1650,
+  "b"
+ ],
+ "p03": [
+  320,
+  1500,
+  "b"
+ ],
+ "p04": [
+  400,
+  1820,
+  "b"
+ ],
+ "p05": [
+  400,
+  1820,
+  "b"
+ ],
+ "p06": [
+  250,
+  1650,
+  "b"
+ ],
+ "p07": [
+  250,
+  1650,
+  "b"
+ ],
+ "p08": [
+  320,
+  1500,
+  "b"
+ ],
+ "p09": [
+  400,
+  1820,
+  "b"
+ ],
+ "p10": [
+  250,
+  1650,
+  "b"
+ ],
+ "p11": [
+  320,
+  1500,
+  "b"
+ ],
+ "p12": [
+  700,
+  2395,
+  "g"
+ ]
+}

@@ -1,0 +1,30 @@
+[package]
+name = "treeline-desktop"
+version = "0.27.0"
+description = "Treeline for Linux and Windows"
+edition = "2024"
+rust-version = "1.88"
+
+[lib]
+name = "treeline_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+serde_json = "1"
+base64 = "0.22"
+treeline-core = { path = "../../../crates/treeline-core" }
+treeline-shield = { path = "../../../crates/treeline-shield" }
+treeline-net = { path = "../../../crates/treeline-net" }
+treeline-chat = { path = "../../../crates/treeline-chat" }
+treeline-spaces = { path = "../../../crates/treeline-spaces" }
+treeline-audio = { path = "../../../crates/treeline-audio" }
+treeline-app = { path = "../../../crates/treeline-app" }
+treeline-radio = { path = "../../../crates/treeline-radio" }
+
+[target.'cfg(windows)'.dependencies]
+treeline-radio = { path = "../../../crates/treeline-radio", features = ["windows-radio"] }

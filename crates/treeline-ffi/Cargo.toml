@@ -1,0 +1,27 @@
+[package]
+name = "treeline-ffi"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Treeline for Android: the shared session behind a Kotlin interface (UniFFI)"
+license-file = "../../LICENSE.md"
+publish = false
+
+[lib]
+name = "treeline_ffi"
+crate-type = ["cdylib", "lib"]
+
+[[bin]]
+name = "uniffi-bindgen"
+path = "src/bin/uniffi-bindgen.rs"
+
+[dependencies]
+treeline-net = { path = "../treeline-net" }
+treeline-app = { path = "../treeline-app" }
+treeline-core = { path = "../treeline-core" }
+serde_json = "1"
+thiserror = "1"
+uniffi = { version = "0.32", features = ["cli"] }
+
+[dev-dependencies]
+treeline-shield = { path = "../treeline-shield" }

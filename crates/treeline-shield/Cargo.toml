@@ -1,0 +1,20 @@
+[package]
+name = "treeline-shield"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+
+[dependencies]
+aho-corasick = "1"
+ed25519-dalek = { version = "2", features = ["rand_core"] }
+flate2 = "1"
+hex = "0.4"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp", "gif"] }
+postcard = { version = "1", features = ["alloc"] }
+serde = { version = "1", features = ["derive"] }
+sha2 = "0.10"
+thiserror = "1"
+treeline-core = { version = "0.1.0", path = "../treeline-core" }
+
+[dev-dependencies]
+rand = "0.8"

@@ -1,0 +1,7 @@
+[workspace]
+resolver = "2"
+members = ["crates/treeline-chat","crates/treeline-core", "crates/treeline-net", "crates/treeline-shield", "crates/treeline-spaces", "crates/treeline-audio", "crates/treeline-app", "crates/treeline-video", "crates/treeline-radio", "crates/treeline-ffi", "apps/desktop/src-tauri"]
+
+# Crypto dependencies are slow unoptimised; build them optimised even in debug.
+[profile.dev.package."*"]
+opt-level = 2

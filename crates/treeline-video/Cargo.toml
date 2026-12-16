@@ -1,0 +1,26 @@
+[package]
+name = "treeline-video"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Shrinks and rebuilds any phone video into Treeline's clean 720p/480p format, on the sender's device"
+license-file = "../../LICENSE.md"
+publish = false
+
+[dependencies]
+treeline-shield = { path = "../treeline-shield" }
+treeline-audio = { path = "../treeline-audio", default-features = false }
+# H.264 decode and encode, built from Cisco's source (BSD) inside the app: no system codecs.
+openh264 = { version = "0.9", features = ["source"] }
+opus = "0.4"
+# AAC sound decoding, pure Rust.
+symphonia-core = "0.6"
+symphonia-codec-aac = "0.6"
+thiserror = "1"
+treeline-spaces = { path = "../treeline-spaces" }
+treeline-core = { path = "../treeline-core" }
+# Drawing a Space recording's stage: pictures, and text in the app's own fonts.
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp", "gif"] }
+ab_glyph = "0.2"
+
+[dev-dependencies]

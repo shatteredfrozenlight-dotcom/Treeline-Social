@@ -1,0 +1,22 @@
+[package]
+name = "treeline-net"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+
+[dependencies]
+hex = "0.4"
+if-addrs = "0.15"
+postcard = { version = "1", features = ["alloc"] }
+rand = "0.8"
+serde = { version = "1", features = ["derive"] }
+sha2 = "0.10"
+socket2 = { version = "0.5", features = ["all"] }
+thiserror = "1"
+treeline-chat = { version = "0.1.0", path = "../treeline-chat" }
+treeline-core = { version = "0.1.0", path = "../treeline-core" }
+treeline-shield = { version = "0.1.0", path = "../treeline-shield" }
+treeline-spaces = { version = "0.1.0", path = "../treeline-spaces" }
+
+[dev-dependencies]
+treeline-chat = { path = "../treeline-chat" }

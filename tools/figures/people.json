@@ -1,0 +1,12 @@
+{"p01": {"pose": "CrossedLegs", "hair": "Beanie", "face": "Calm", "facialHair": "Full"},
+ "p02": {"pose": "ClosedLegWB", "hair": "Long", "face": "Smile"},
+ "p03": {"pose": "CrossedLegs", "hair": "ShortWavy", "face": "Explaining", "accessory": "GlassRound"},
+ "p04": {"pose": "OneLegUpWB", "hair": "Bun", "face": "Cute"},
+ "p05": {"pose": "OneLegUpBW", "hair": "Afro", "face": "Serious"},
+ "p06": {"pose": "ClosedLegWB", "hair": "GrayShort", "face": "OldAged", "facialHair": "Goatee"},
+ "p07": {"pose": "ClosedLegBW", "hair": "LongCurly", "face": "Calm"},
+ "p08": {"pose": "CrossedLegs", "hair": "HatHip", "face": "Smile", "facialHair": "MoustacheThin"},
+ "p09": {"pose": "OneLegUpWB", "hair": "Hijab", "face": "Cute"},
+ "p10": {"pose": "ClosedLegBW", "hair": "MediumShort", "face": "Explaining", "accessory": "GlassClubmaster"},
+ "p11": {"pose": "CrossedLegs", "hair": "GrayBun", "face": "OldAged", "accessory": "GlassRound"},
+ "p12": {"pose": "Wheelchair", "hair": "ShortCurly", "face": "Smile"}}

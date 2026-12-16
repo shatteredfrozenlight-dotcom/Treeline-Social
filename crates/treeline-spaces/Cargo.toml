@@ -1,0 +1,17 @@
+[package]
+name = "treeline-spaces"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+
+[dependencies]
+ed25519-dalek = "2"
+postcard = { version = "1", features = ["alloc"] }
+rand = "0.8"
+serde = { version = "1", features = ["derive"] }
+sha2 = "0.10"
+thiserror = "1"
+treeline-core = { version = "0.1.0", path = "../treeline-core" }
+
+[dev-dependencies]
+treeline-shield = { path = "../treeline-shield" }
